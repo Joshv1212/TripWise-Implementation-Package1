@@ -1,0 +1,7 @@
+AI Prompts Used for TripWise Vacation Enhancement
+
+1. Help me remove the Implementation Demo tab from TripWise and replace it with a useful itinerary tab for the traveler.
+2. Help me update TripWise so users can type starting location and destination while also using city/state autocomplete suggestions.
+3. Help me add trip type, travel style, hotel suggestions, pit stops, and a generated itinerary to TripWise.
+4. Help me redesign TripWise to look more lively, colorful, and vacation-focused while still looking professional.
+5. Help me update the JavaScript so every tab works and the website dynamically updates costs, recommendation, stops, and itinerary.
